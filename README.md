@@ -1,36 +1,171 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# History Learning Platform Frontend
 
-## Getting Started
+An interactive history learning platform frontend designed for middle school students and teachers, focused on improving learning engagement through structured lessons, quizzes, flashcards, and gamified learning experiences.
 
-First, run the development server:
+---
+
+## Project Overview
+
+This frontend application provides the user interface for a business-oriented educational platform that helps students learn history in a more interactive and engaging way.
+
+The platform combines:
+- Structured learning content
+- Teacher-managed classrooms
+- Real-time interaction
+- Gamification mechanics
+- Social learning features
+
+The system was designed to make history learning more accessible and reliable compared to unstructured online learning resources.
+
+---
+
+## Main Features
+
+### Authentication & Authorization
+- Login and registration system
+- JWT-based authentication flow
+- Student and Teacher roles
+
+### Lesson Learning Interface
+- Slide-based history lessons
+- Educational video integration
+- Historical figure and location content
+- Lesson progress tracking
+
+### Flashcard & Quiz Learning
+- Interactive flashcards
+- Multiple-choice quizzes
+- Quiz result visualization
+- Learning progress interface
+
+### Classroom & Group System
+- Teacher classroom management UI
+- Student group participation
+- Assignment and activity interfaces
+
+### Social Features
+- Friend system
+- Online/offline user presence
+- Real-time interaction support
+
+### Gamification Features
+- Achievement display system
+- Reward points interface
+- Avatar and frame customization
+- Student profile progression
+
+---
+
+## Tech Stack
+
+### Frontend
+- Next.js
+- React
+- TypeScript
+- TailwindCSS
+
+### Additional Technologies
+- Socket.IO Client
+- Axios
+- JWT Authentication
+- Responsive UI Design
+
+---
+
+## Frontend Architecture
+
+The project follows a component-based architecture with:
+- Reusable UI components
+- Modular feature organization
+- API service abstraction
+- Client-side state management
+- Responsive layouts
+
+---
+
+## Project Structure
+
+```bash
+src/
+├── app/
+├── components/
+├── services/
+├── hooks/
+├── types/
+├── utils/
+└── styles/
+```
+
+---
+
+## Installation
+
+### Clone repository
+
+```bash
+git clone <your-repository-url>
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Environment Variables
+
+Create a `.env.local` file:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:3000
+```
+
+---
+
+## Run The Project
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Production Build
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm run start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Responsive Design
 
-To learn more about Next.js, take a look at the following resources:
+The frontend is designed to support:
+- Desktop devices
+- Tablet devices
+- Mobile devices
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Future Improvements
 
-## Deploy on Vercel
+Planned features:
+- Admin dashboard
+- Interactive historical maps
+- Real-time classroom sessions
+- AI-assisted learning recommendations
+- Advanced analytics dashboard
+- Improved accessibility support
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Status
+
+This project is currently under active development and was initially developed for an academic enterprise-oriented software engineering project.
+
+---
+
+## Author
+
+Developed by Shinpei.
